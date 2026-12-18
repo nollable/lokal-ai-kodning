@@ -1,0 +1,7 @@
+.loop/
+.aider*
+!kit/.aider.conf.yml
+!kit/.aider.model.settings.yml
+!kit/.aiderignore
+*.diff
+*.log
